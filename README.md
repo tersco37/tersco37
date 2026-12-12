@@ -9,6 +9,7 @@ Through industry certifications, hands-on labs, Cyber Range internship experienc
 
 - **[Vulnerability Management Program Implementation](https://github.com/tersco37/Vulnerability-Management-Program)** — Cyber Range internship project covering vulnerability assessments, Tenable scanning, PowerShell remediation, and remediation validation.
 - **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)** — Hands-on remediation exercises using scripting and command-line tools to address security vulnerabilities.
+- **[Threat Hunt]** - Microsoft Sentinel KQL threat hunt, Larkfield Consulting scenario (31 flags solved)
 
 ## ☁️ Cloud Security & Architecture
 
